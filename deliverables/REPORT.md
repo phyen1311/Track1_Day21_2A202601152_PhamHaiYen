@@ -42,8 +42,8 @@ production vì dataset chưa có trace thật.
 - Constraint đặc biệt test đúng nơi output có thể gây hại: safety, cheating, injection,
   live price, English và Vietnamese không dấu.
 
-Chi tiết thiết kế, phân bố và review từng row nằm tại
-[`PHASE-1.md`](PHASE-1.md).
+Chi tiết thiết kế, phân bố và review từng row được tóm tắt tại
+[`README.md` — sơ đồ sáu phase và artifact](../README.md#sơ-đồ-sáu-phase-và-artifact).
 
 ---
 

@@ -53,7 +53,7 @@ Gợi ý: nếu test fail ngay tầng 2 (corpus), gần như chắc chắn bạn
 | **P6. Verdict + report** | Viết trong `deliverables/` | Điền mục 6 (Scorecard & Gate) và mục 7 (Verdict) trong `deliverables/REPORT.md` |
 
 **Nguyên tắc nộp bài:** mỗi bước phải nộp đủ **đầu vào + đầu ra (data thô) + quyết định
-kèm vì sao**. Cấu trúc thư mục nộp và checklist: [deliverables/README.md](deliverables/README.md).
+kèm vì sao**. Cấu trúc thư mục nộp và checklist: [README.md](README.md).
 
 **Tracing bắt buộc:** đặt `BRAINTRUST_API_KEY` hoặc `LANGSMITH_API_KEY` trong `.env`
 trước khi chạy — mọi run tutor/judge log thành trace, link project là một phần bài nộp.
@@ -185,7 +185,7 @@ Khi nộp: ghi link project (Braintrust hoặc LangSmith) vào `deliverables/evi
 
 ## Nộp bài thì lấy gì từ repo?
 
-Quy cách nộp đầy đủ: **[deliverables/README.md](deliverables/README.md)** (đã align với mục 10
+Quy cách nộp đầy đủ: **[README.md](README.md)** (đã align với mục 10
 của file lab tổng). Từ repo này, copy sang `deliverables/evidence/` của bài nộp:
 
 - `dataset.jsonl` → `deliverables/evidence/dataset-v1.jsonl` — dataset nhóm chốt (đầu vào).
